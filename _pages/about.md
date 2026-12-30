@@ -20,7 +20,7 @@ I am Gabriele Buontempo, a PhD student in Economics at <a href="https://www.econ
 
 My research interests are in **macroeconomic theory and empirics**. In particular, I study how heterogeneity in beliefs and expectations affects business cycles, inflation dynamics, and the transmission of monetary and fiscal policy. 
 
-You can find my **CV** <a href="{{ site.baseurl }}/files/Gabriele_Buontempo_CV.pdf" target="_blank" rel="noopener noreferrer">here</a>.
+You can find my academic **CV** <a href="{{ site.baseurl }}/files/Gabriele_Buontempo_CV.pdf" target="_blank" rel="noopener noreferrer">here</a>.
 
 My most recent **paper**, "<a href="{{ site.baseurl }}/files/JMP_Buontempo_SaversInflationExpectations.pdf" target="_blank" rel="noopener noreferrer">The Inflation Expectations of Savers and Hand-to-Mouth Households</a>," is featured below. My other projects are outlined under the <a href="{{ site.baseurl }}/research/">Research</a> tab.
 
